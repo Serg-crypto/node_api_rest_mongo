@@ -1,0 +1,21 @@
+{
+  "name": "ejemplo_node_crud",
+  "version": "1.0.0",
+  "description": "CRUD con nodejs y mongodb",
+  "license": "ISC",
+  "author": "Sergio",
+  "type": "commonjs",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "nodemon src/app.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.16.5"
+  }
+}
